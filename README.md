@@ -12,7 +12,7 @@
 ## 📥 ดาวน์โหลดไฟล์ APK
 
 👉 **[📥 ดาวน์โหลดไฟล์ APK เวอร์ชันล่าสุด (Latest Release)](https://github.com/VRmagician/aion-cockpit-aibox-releases/releases/latest)**  
-*(เลือกดาวน์โหลดไฟล์ `AION_Cockpit_AIBox-v1.1.0.apk` จากหน้า Releases)*
+*(เลือกดาวน์โหลดไฟล์ `AION_Cockpit_AIBox-v1.1.1.apk` จากหน้า Releases)*
 
 > ⚠️ **แยกให้ชัดเจนก่อนติดตั้ง:**  
 > แอปนี้สำหรับ **กล่อง Android AI Box / จอ Android / แท็บเล็ต** เท่านั้น *(ไม่ได้ทำงานบน Android Auto แบบเสียบสายมือถือตรง)*  
